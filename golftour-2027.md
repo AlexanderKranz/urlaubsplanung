@@ -44,22 +44,24 @@ Wird jetzt geprüft. Vorteil laut erster Einschätzung: höchste Golfplatzdichte
 | Santa Clara | Marbella (N-340 km 187,5) | **21 min** | ~30–40 min | – (nicht recherchiert) | **110 €** | ✅ mit Golfamore |
 | ~~Finca Cortesín~~ | Casares | **~35 min** | – (nicht recherchiert) | "undulating", stark abfallende Fairways, erhöhte Lage | **382 €** | nein |
 | Santana Golf | Mijas Costa, Golf Valley | **32 min** | ~30–40 min | flach, ehemalige Avocado-Plantage, von Mijas-Bergen umgeben | **95 €** | nein |
-| La Cala Resort — Europa + America (36 Loch) | Mijas Costa | **34 min** | ~30–40 min | Europa flacher als America/Asia, Fluss Ojén quert 8 Löcher | **268 €** (beide Kurse zusammen) | nein |
+| ~~La Cala Resort — Europa + America (36 Loch)~~ | Mijas Costa | **34 min** | ~30–40 min | Europa flacher als America/Asia, Fluss Ojén quert 8 Löcher | **268 €** (beide Kurse zusammen) | nein |
 | Real Club de Sotogrande | Sotogrande | **45 min** | – (nicht recherchiert) | flach (flacher als die anderen Sotogrande-Plätze, die in die Hügel gebaut sind), nah an der Küste, Robert-Trent-Jones-Design, Wasserhindernisse an Loch 12–14 & 16–17 | **420 €** | nein |
+| Río Real | Marbella (Golden Mile, östlich) | – (nicht recherchiert; **10 min** ab Santa Clara) | – (nicht recherchiert) | sanft geneigtes, welliges Gelände Richtung Meer, moderater als die meisten anderen Plätze der Woche | **115 €** | nein |
+| Los Naranjos | Nueva Andalucía | **16 min** | – (nicht recherchiert) | 1.–9. uneben (Bäume/Wasser), 10.–18. flach, Orangenbäume gesäumt | **185 €** | nein |
 | Baviera Golf | Vélez-Málaga (östlich von Málaga) | **1:10** — sehr weit | ~40 min | – (nicht recherchiert) | **55 €** | ✅ mit Golfamore |
 
-→ Vom Flughafen aus bieten sich Santa Clara, Santana und La Cala an (alle 30–40 min) — passend für An-/Abreisetag. Finca Cortesín ist raus aus der Rotation (durch La Cala auf Tag 2 ersetzt).
+→ Vom Flughafen aus bieten sich Santa Clara, Santana und La Cala an (alle 30–40 min) — passend für An-/Abreisetag. Finca Cortesín und La Cala sind raus aus der Rotation.
 
 #### Golf-Rotation (vom Nutzer festgelegt)
 | Tag | Datum | Tee-off | Ablauf | Platz | Preis / Person | Bemerkung |
 |---|---|---|---|---|---|---|
 | 1 | Sa 13.03. | 14:30 | LH 1148 an 12:20 → Mietwagen → Golf → Check-in Airbnb | **✅ Santana** | 95 € | 30–40 min ab Flughafen |
-| 2 | So 14.03. | 8:00 & 14:00 | 36 Loch, Golf ab Hotel | **✅ La Cala Europa + America** | 268 € | ~34 min ab Hotel; von Tag 3 hierher verschoben, löst den "2 Runden"-Wunsch weiterhin über den Resort-Verbund |
-| 3 | Mo 15.03. | 11:39 | Golf ab Hotel | **✅ Real Club de Sotogrande** | 420 € | **Gebucht (Ben)**; ersetzt La Cala an Tag 3; 45 min ab Hotel, flaches Terrain (Robert Trent Jones) |
-| 4 | Di 16.03. | 10:30 | Golf ab Hotel | **✅ Santa Clara** | 110 € | 21 min ab Hotel, entspannter normaler Tag |
+| 2 | So 14.03. | 8:00 & 14:00 | 36 Loch, Golf ab Hotel | **✅ Santa Clara + Río Real** | 110 € + 115 € = 225 € | La Cala ist raus (nicht begehbar); Santa Clara morgens, danach Río Real nachmittags, 10 min Fahrtzeit zwischen den Plätzen |
+| 3 | Mo 15.03. | 11:39 | Golf ab Hotel | **✅ Real Club de Sotogrande** | 420 € | **Gebucht (Ben)**; 45 min ab Hotel, flaches Terrain (Robert Trent Jones) |
+| 4 | Di 16.03. | offen | Golf ab Hotel | **🔶 Offen** — Santana, Río Real oder Santa Clara erneut, oder Los Naranjos | 95 € / 115 € / 110 € / 185 € | Entscheidung fällt am Ende von Tag 2 |
 | 5 | Mi 17.03. | 8:00 | Golf, danach direkt zum Flughafen, LH 1151 ab 17:10 | **✅ Baviera** | 55 € | ~40 min zum Flughafen — keine Rückfahrt zum Hotel mehr nötig, spart die 1:10-Rückfahrt gegenüber der alten Reihenfolge |
 
-→ **Greenfees gesamt pro Person: 948 €** (95+268+420+110+55)
+→ **Greenfees gesamt pro Person: 890–980 €** (95+225+420+55 = 795 fix, + Tag 4 zwischen 95 € und 185 €, je nach Entscheidung)
 
 #### Kosten gesamt pro Person (Costa del Sol, Stand jetzt)
 | Posten | Preis / Person | Status |
@@ -67,14 +69,14 @@ Wird jetzt geprüft. Vorteil laut erster Einschätzung: höchste Golfplatzdichte
 | Flug (LH 1148 + LH 1151, Economy Comfort) | 432,64 € | **Gebucht (separat)** |
 | Unterkunft (Airbnb, 459 € / 2 Pers., bis 11.02. kostenlos stornierbar) | 229,50 € | **Gebucht (Ben)** |
 | Mietwagen (255 € / 2 Pers.) | 127,50 € | **Gebucht (Ben)** |
-| Greenfees (5 Tage, s. oben) | 948,00 € | teils gebucht (Sotogrande von Ben), Rest noch buchen |
-| **Gesamt** | **1.737,64 €** | |
+| Greenfees (5 Tage, s. oben) | 890,00–980,00 € | teils gebucht (Sotogrande von Ben), Rest noch buchen, Tag 4 offen |
+| **Gesamt** | **1.679,64–1.769,64 €** | |
 
 #### Offene Punkte (Costa del Sol)
-- **Los Naranjos** (16 min ab Hotel, 185 €, kein Golfamore, 1.–9. uneben/10.–18. flach) bleibt als günstigere Alternative im Hinterkopf, falls doch wieder ein Platz für Tag 2 gesucht wird.
+- **Tag 4:** Entscheidung zwischen Santana, Río Real oder Santa Clara (jeweils erneut) sowie Los Naranjos fällt erst am Ende von Tag 2.
 - **Santana** (Tag 1): noch nicht buchbar. Laut Homepage sind E-Trolleys mietbar, und die Etikette-Regeln haben einen Abschnitt zu Hand-/E-Trolleys — Laufen sollte also möglich sein.
-- **La Cala** (Tag 2): wegen Laufen angeschrieben (Antwort steht noch aus). Auffällig: 2 Einzelrunden zu buchen ist günstiger als das 36-Loch-Package.
-- **Santa Clara** (Tag 4): noch nicht buchbar.
+- **Santa Clara** (Tag 2/ggf. Tag 4): noch nicht buchbar.
+- **Río Real** (Tag 2): wäre schon buchbar, E-Trolleys laut Homepage ebenfalls möglich. Buchung wird aber zurückgehalten, bis Santa Clara auch gebucht werden kann (beide gehören zum selben Golftag).
 - **Baviera** (Tag 5): Trolleys ebenfalls mietbar, Laufen also auch hier möglich. Schon buchbar, allerdings nicht über die App.
 - **Santa Clara & Baviera — Buchung bewusst zurückgestellt:** beide laufen über Golfamore, die 2027er Karte gibt es noch nicht, in Q4 sind vermutlich noch Promos zu erwarten — deshalb mit der Buchung dieser beiden noch warten.
 
