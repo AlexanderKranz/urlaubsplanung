@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Donau-Kreuzfahrt · 19.–23. Dezember 2026</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+  :root {
+    --navy:       #14304F;
+    --navy-dark:  #0F2440;
+    --gold:       #F0C36A;
+    --gold-text:  #A0703A;
+    --cream:      #F5F0E8;
+    --card:       #FFFFFF;
+    --ink:        #1C2430;
+    --line:       #E8DCC6;
+    --pill:       #E8EEF5;
+    --note-bg:    #FDF1D8;
+    --note-bar:   #F0B84A;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background: var(--cream);
+    color: var(--ink);
+    min-height: 100vh;
+    font-size: 17px;
+    line-height: 1.45;
+  }
+
+  .wrap { max-width: 720px; margin: 0 auto; }
+
+  header {
+    background: linear-gradient(135deg, var(--navy), var(--navy-dark));
+    color: #fff;
+    padding: 48px 28px 36px;
+  }
+  header .wrap { padding: 0 8px; }
+  .kicker {
+    color: var(--gold);
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    font-size: 15px;
+    text-transform: uppercase;
+  }
+  h1 {
+    font-size: clamp(32px, 7vw, 46px);
+    font-weight: 800;
+    line-height: 1.08;
+    margin: 10px 0 14px;
+  }
+  .sub { color: #C9D3E0; font-size: 17px; }
+
+  main { padding: 28px 16px 36px; }
+
+  .day {
+    background: var(--card);
+    border-radius: 14px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+    display: flex;
+    gap: 18px;
+    padding: 22px 22px 22px 22px;
+    margin-bottom: 16px;
+    border: 2px solid transparent;
+  }
+  .day.best { border-color: var(--gold); }
+
+  .date {
+    flex: 0 0 104px;
+    border-right: 2px solid var(--line);
+    padding-right: 12px;
+  }
+  .date .dow {
+    color: var(--gold-text);
+    font-weight: 600;
+    font-size: 15px;
+  }
+  .date .dm {
+    color: var(--navy);
+    font-weight: 800;
+    font-size: 30px;
+    line-height: 1.1;
+  }
+
+  .body { flex: 1; min-width: 0; }
+  h2 {
+    color: var(--navy);
+    font-size: 24px;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .badge {
+    background: var(--gold);
+    color: var(--navy);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    padding: 3px 10px;
+    border-radius: 999px;
+  }
+  .time {
+    display: inline-block;
+    background: var(--pill);
+    color: var(--navy);
+    font-weight: 600;
+    font-size: 15px;
+    padding: 3px 12px;
+    border-radius: 999px;
+    margin: 8px 0 10px;
+  }
+  ul { list-style: none; }
+  li {
+    position: relative;
+    padding-left: 18px;
+    margin: 4px 0;
+  }
+  li::before {
+    content: '•';
+    position: absolute;
+    left: 2px;
+  }
+  .note {
+    background: var(--note-bg);
+    border-left: 4px solid var(--note-bar);
+    border-radius: 6px;
+    padding: 8px 14px;
+    margin-top: 12px;
+    font-size: 15px;
+  }
+
+  footer {
+    background: var(--navy-dark);
+    color: #C9D3E0;
+    padding: 26px 28px;
+    font-size: 15px;
+  }
+  footer .wrap { padding: 0 8px; }
+  footer strong { color: #fff; }
+
+  @media (max-width: 480px) {
+    body { font-size: 16px; }
+    .day { gap: 14px; padding: 18px 16px; }
+    .date { flex-basis: 78px; padding-right: 10px; }
+    .date .dm { font-size: 24px; }
+    h2 { font-size: 21px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="kicker">A-ROSA Donna · Donau</div>
+    <h1>Advents-Kreuzfahrt<br>mit Kleinkind</h1>
+    <div class="sub">19.–23. Dezember 2026 · dunkel ab ca. 16:15</div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="day">
+    <div class="date"><div class="dow">SA</div><div class="dm">19.12.</div></div>
+    <div class="body">
+      <h2>Passau</h2>
+      <span class="time">Ablegen 16:00</span>
+      <ul>
+        <li>Früh anreisen, Christkindlmarkt am Dom</li>
+        <li>Babybett &amp; Hochstuhl beim Check-in prüfen</li>
+        <li>Ruhiger erster Abend</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="day">
+    <div class="date"><div class="dow">SO</div><div class="dm">20.12.</div></div>
+    <div class="body">
+      <h2>Wachau → Wien</h2>
+      <span class="time">Wien 14:00 – 23:59</span>
+      <ul>
+        <li>Vormittags Wachau vom Panoramadeck</li>
+        <li>Mittagsschlaf an Bord</li>
+        <li>Weihnachtsmarkt am Riesenradplatz (Prater, nah am Schiff) oder Rathausplatz</li>
+        <li>Gegen 19 Uhr zurück</li>
+      </ul>
+      <div class="note">Zoo Schönbrunn lohnt sich zeitlich nicht</div>
+    </div>
+  </section>
+
+  <section class="day">
+    <div class="date"><div class="dow">MO</div><div class="dm">21.12.</div></div>
+    <div class="body">
+      <h2>Dürnstein</h2>
+      <span class="time">07:00 – 12:00</span>
+      <ul>
+        <li>1–1,5 Std. Bummel: Stiftsturm, Donauufer</li>
+        <li>Trage statt Buggy (Kopfsteinpflaster)</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="day">
+    <div class="date"><div class="dow">MO</div><div class="dm">21.12.</div></div>
+    <div class="body">
+      <h2>Melk</h2>
+      <span class="time">15:00 – 21:00</span>
+      <ul>
+        <li>Wachau-Fahrt + Mittagsschlaf an Bord</li>
+        <li>Altstadt in der Dämmerung, Blick aufs beleuchtete Stift</li>
+      </ul>
+      <div class="note">Stift im Winter nur mit Führung (11:00 / 13:30 / 15:00) – an Bord nach Sondertermin fragen</div>
+    </div>
+  </section>
+
+  <section class="day best">
+    <div class="date"><div class="dow">DI</div><div class="dm">22.12.</div></div>
+    <div class="body">
+      <h2>Linz <span class="badge">BESTER TAG</span></h2>
+      <span class="time">07:00 – 19:30</span>
+      <ul>
+        <li>Pöstlingbergbahn ab Hauptplatz</li>
+        <li>Grottenbahn mit Drachenzug (Dez. 10–17 Uhr)</li>
+        <li>Mittagsschlaf an Bord</li>
+        <li>Christkindlmarkt Hauptplatz / Volksgarten</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="day">
+    <div class="date"><div class="dow">MI</div><div class="dm">23.12.</div></div>
+    <div class="body">
+      <h2>Passau</h2>
+      <span class="time">Ankunft 07:00</span>
+      <ul>
+        <li>Frühstück, ausschiffen, früh heimfahren</li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <strong>Mitnehmen:</strong> Thermo-Overall, Fäustlinge, Fußsack, Trage, Verdunkelung, White-Noise, Snacks, ein paar neue Spielsachen
+  </div>
+</footer>
+
+</body>
+</html>
