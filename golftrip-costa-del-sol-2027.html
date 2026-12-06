@@ -281,6 +281,20 @@
   }
   .badge-line { margin-top: 12px; display: flex; gap: 8px; flex-wrap: wrap; }
 
+  .options { list-style: none; margin: 4px 0 0; padding: 0; }
+  .options li {
+    display: flex; justify-content: space-between; align-items: baseline; gap: 12px;
+    padding: 8px 0;
+    border-top: 1px solid var(--line);
+  }
+  .options li:first-child { border-top: none; }
+  .options .opt-name { font-weight: 600; color: var(--ink); font-size: 0.94rem; }
+  .options .opt-info { display: block; font-size: 0.84rem; color: var(--muted); font-weight: 400; }
+  .options .opt-price {
+    font-family: var(--font-mono); font-variant-numeric: tabular-nums;
+    font-size: 0.9rem; color: var(--ink); white-space: nowrap;
+  }
+
   /* ---------- Cost table ---------- */
   .table-wrap {
     overflow-x: auto;
@@ -420,12 +434,12 @@
   <header class="hero">
     <p class="eyebrow">Golftrip &middot; 13.–17. März 2027</p>
     <h1 class="title">Fünf Tage Costa del Sol</h1>
-    <p class="lede">Zwei Spieler, ein Mietwagen, Plätze rund um Marbella und Sotogrande. Golf direkt nach der Landung und direkt vor dem Rückflug, dazwischen drei Tage ab Hotel — Tag 4 wird erst am Ende von Tag 2 entschieden.</p>
+    <p class="lede">Zwei Spieler, ein Mietwagen, Plätze rund um Marbella und Sotogrande. Golf direkt nach der Landung und direkt vor dem Rückflug, dazwischen drei Tage ab Airbnb — Tag 4 wird erst am Ende von Tag 2 entschieden.</p>
     <div class="stat-row">
       <div class="stat"><span class="stat-value">5</span><span class="stat-label">Golftage</span></div>
       <div class="stat"><span class="stat-value">4</span><span class="stat-label">Nächte</span></div>
       <div class="stat"><span class="stat-value">108</span><span class="stat-label">Loch gesamt</span></div>
-      <div class="stat"><span class="stat-value">5–6</span><span class="stat-label">Plätze</span></div>
+      <div class="stat"><span class="stat-value">6</span><span class="stat-label">Plätze</span></div>
     </div>
   </header>
 
@@ -454,16 +468,16 @@
           <span class="day-flight">LH&nbsp;1148 &middot; FRA 09:20 → AGP 12:20</span>
           <div class="course-row">
             <h3 class="course-name">Santana Golf</h3>
-            <div class="day-cost">95&nbsp;€ <small>/ Person</small></div>
+            <div class="day-cost">139&nbsp;€ <small>/ Person</small></div>
           </div>
           <div class="meta-row">
             <span class="meta"><strong>32&nbsp;min</strong> ab Flughafen</span>
-            <span class="meta">32&nbsp;min bis Hotel</span>
-            <span class="meta">Tee-off ca. <strong>14:30</strong></span>
+            <span class="meta">32&nbsp;min bis Airbnb</span>
+            <span class="meta">Tee-off <strong>14:20</strong></span>
             <span class="meta">18 Loch</span>
           </div>
           <p class="verdict">Flach, ehemalige Avocado-Plantage im Golf Valley, von den Mijas-Bergen umgeben — einer der drei flughafennahen Plätze, deshalb der richtige Start für den Ankunftstag.</p>
-          <p class="note">Nach der Runde weiter zum Airbnb (liegt in der Nähe vom Ona Marbella Inn), Check-in. Kein Golfamore-Rabatt an diesem Platz.</p>
+          <p class="note">Nach der Runde weiter zum Airbnb (liegt in der Nähe vom Ona Marbella Inn), Check-in. Kein Golfamore-Rabatt an diesem Platz. E-Trolleys sind mietbar, Laufen also möglich.</p>
         </div>
       </li>
 
@@ -472,17 +486,18 @@
         <div class="day-body">
           <div class="course-row">
             <h3 class="course-name">Santa Clara + Río Real</h3>
-            <div class="day-cost">225&nbsp;€ <small>/ Person</small></div>
+            <div class="day-cost">236,50&nbsp;€ <small>/ Person</small></div>
           </div>
           <div class="meta-row">
-            <span class="meta"><strong>15&nbsp;min</strong> ab Hotel</span>
-            <span class="meta">Tee-off ca. <strong>8:00</strong> (Santa Clara)</span>
-            <span class="meta">Tee-off ca. <strong>14:00</strong> (Río Real)</span>
+            <span class="meta"><strong>15&nbsp;min</strong> ab Airbnb</span>
+            <span class="meta">Tee-off <strong>8:10</strong> (Santa Clara)</span>
+            <span class="meta">Tee-off <strong>14:00</strong> (Río Real)</span>
             <span class="meta"><strong>10&nbsp;min</strong> zwischen den Plätzen</span>
             <span class="meta">36 Loch</span>
+            <span class="meta">Santa Clara (Golfamore) vor Ort zahlen</span>
           </div>
-          <p class="verdict">Zwei Runden in Marbella selbst: Santa Clara am Vormittag (110&nbsp;€, mit Golfamore), danach Río Real am Nachmittag (115&nbsp;€) — nur 10&nbsp;min Fahrt dazwischen.</p>
-          <p class="note">Río Real: sanft geneigtes, welliges Gelände Richtung Meer, kein Golfamore-Rabatt. Santa Clara noch nicht buchbar.</p>
+          <p class="verdict">Zwei Runden in Marbella selbst: Santa Clara am Vormittag (102,50&nbsp;€), danach Río Real am Nachmittag (134&nbsp;€) — nur 10&nbsp;min Fahrt dazwischen.</p>
+          <p class="note">Río Real: sanft geneigtes, welliges Gelände Richtung Meer, kein Golfamore-Rabatt, E-Trolleys mietbar. Santa Clara: Greenfee (102,50&nbsp;€) wird vor Ort bezahlt.</p>
         </div>
       </li>
 
@@ -494,7 +509,7 @@
             <div class="day-cost">420&nbsp;€ <small>/ Person</small></div>
           </div>
           <div class="meta-row">
-            <span class="meta"><strong>45&nbsp;min</strong> ab Hotel</span>
+            <span class="meta"><strong>45&nbsp;min</strong> ab Airbnb</span>
             <span class="meta">Sotogrande</span>
             <span class="meta">Tee-off <strong>11:39</strong></span>
             <span class="meta">18 Loch</span>
@@ -509,9 +524,16 @@
         <div class="day-body">
           <div class="course-row">
             <h3 class="course-name">Noch offen</h3>
-            <div class="day-cost">95–185&nbsp;€ <small>/ Person</small></div>
+            <div class="day-cost">55–185&nbsp;€ <small>/ Person</small></div>
           </div>
-          <p class="verdict">Entscheidung fällt erst am Ende von Tag 2 — zur Wahl stehen Santana, Río Real oder Santa Clara jeweils erneut, oder Los Naranjos als vierte Option (16&nbsp;min ab Hotel, 185&nbsp;€, erste 9 Loch uneben, zweite 9 flach).</p>
+          <p class="verdict">Entscheidung fällt erst am Ende von Tag 2. Zur Wahl stehen:</p>
+          <ul class="options">
+            <li><span class="opt-name">Baviera Golf<span class="opt-info">1:10&nbsp;h ab Airbnb, Vélez-Málaga · mit Golfamore</span></span><span class="opt-price">55&nbsp;€</span></li>
+            <li><span class="opt-name">Santa Clara (erneut)<span class="opt-info">15&nbsp;min ab Airbnb · mit Golfamore</span></span><span class="opt-price">102,50&nbsp;€</span></li>
+            <li><span class="opt-name">Río Real (erneut)<span class="opt-info">15&nbsp;min ab Airbnb</span></span><span class="opt-price">134&nbsp;€</span></li>
+            <li><span class="opt-name">Santana (erneut)<span class="opt-info">32&nbsp;min ab Airbnb</span></span><span class="opt-price">139&nbsp;€</span></li>
+            <li><span class="opt-name">Los Naranjos<span class="opt-info">16&nbsp;min ab Airbnb · erste 9 Loch uneben, zweite 9 flach</span></span><span class="opt-price">185&nbsp;€</span></li>
+          </ul>
           <div class="badge-line"><span class="badge warn">Entscheidung am Ende Tag 2</span></div>
         </div>
       </li>
@@ -521,17 +543,17 @@
         <div class="day-body">
           <span class="day-flight">LH&nbsp;1151 &middot; AGP 17:10 → FRA 20:10</span>
           <div class="course-row">
-            <h3 class="course-name">Baviera Golf</h3>
-            <div class="day-cost">55&nbsp;€ <small>/ Person, mit Golfamore</small></div>
+            <h3 class="course-name">Mijas Golf – Los Lagos</h3>
+            <div class="day-cost">115&nbsp;€ <small>/ Person</small></div>
           </div>
           <div class="meta-row">
-            <span class="meta"><strong>1:10&nbsp;h</strong> ab Hotel; <strong>40&nbsp;min</strong> bis Flughafen</span>
-            <span class="meta">Vélez-Málaga</span>
-            <span class="meta">Tee-off ca. <strong>8:00</strong></span>
+            <span class="meta"><strong>35&nbsp;min</strong> ab Airbnb; <strong>25&nbsp;min</strong> bis Flughafen</span>
+            <span class="meta">Mijas</span>
+            <span class="meta">Tee-off <strong>8:10</strong></span>
             <span class="meta">18 Loch</span>
           </div>
-          <p class="verdict">Am Fuß der Sierra de Almijara, deutlich östlich von Málaga.</p>
-          <p class="note">Bewusst auf den Abreisetag gelegt: nach der Runde geht's direkt zum Flughafen (~40&nbsp;min) statt zurück zum Hotel (1:10) — spart die sonst nötige lange Rückfahrt. Mietwagen-Rückgabe am Flughafen vor dem 17:10-Abflug.</p>
+          <p class="verdict">Relativ flach, breite und offene Fairways, von Robert Trent Jones Sr. designt – viele Seen, aber kein problematisches Terrain.</p>
+          <p class="note">Nach der Runde direkt zum Flughafen, Mietwagen-Rückgabe vor dem 17:10-Abflug. Kein Golfamore-Rabatt an diesem Platz. E-Trolleys sind mietbar, Laufen also möglich.</p>
 
         </div>
       </li>
@@ -541,7 +563,7 @@
 
   <section class="costs">
     <h2 class="section-head">Kosten im Detail</h2>
-    <p class="section-sub">Alle Beträge pro Person. Golfamore-Kartenrabatt (50&nbsp;%) gilt nur bei Baviera und Santa Clara — bei allen anderen Plätzen der Normalpreis.</p>
+    <p class="section-sub">Alle Beträge pro Person. Golfamore-Kartenrabatt (50&nbsp;%) gilt nur bei Santa Clara und Baviera — bei allen anderen Plätzen der Normalpreis.</p>
 
     <div class="table-wrap">
       <table>
@@ -570,18 +592,18 @@
           </tr>
           <tr>
             <td class="item">Tag 1 — Santana</td>
-            <td class="num" data-label="Preis / Person">95,00&nbsp;€</td>
-            <td data-label="Status"><span class="badge danger">noch buchen</span></td>
+            <td class="num" data-label="Preis / Person">139,00&nbsp;€</td>
+            <td data-label="Status"><span class="badge ok">Gebucht (Alex)</span></td>
           </tr>
           <tr>
-            <td class="item">Tag 2 — Santa Clara <span class="sub">(mit Golfamore)</span></td>
-            <td class="num" data-label="Preis / Person">110,00&nbsp;€</td>
-            <td data-label="Status"><span class="badge danger">noch buchen</span></td>
+            <td class="item">Tag 2 — Santa Clara <span class="sub">(Golfamore - vor Ort zu zahlen)</span></td>
+            <td class="num" data-label="Preis / Person">102,50&nbsp;€</td>
+            <td data-label="Status"><span class="badge ok">Gebucht (Alex)</span></td>
           </tr>
           <tr>
             <td class="item">Tag 2 — Río Real</td>
-            <td class="num" data-label="Preis / Person">115,00&nbsp;€</td>
-            <td data-label="Status"><span class="badge danger">noch buchen</span></td>
+            <td class="num" data-label="Preis / Person">134,00&nbsp;€</td>
+            <td data-label="Status"><span class="badge ok">Gebucht (Alex)</span></td>
           </tr>
           <tr>
             <td class="item">Tag 3 — Real Club de Sotogrande</td>
@@ -589,25 +611,25 @@
             <td data-label="Status"><span class="badge ok">Gebucht (Ben)</span></td>
           </tr>
           <tr>
-            <td class="item">Tag 4 — noch offen <span class="sub">Santana / Río Real / Santa Clara erneut, oder Los Naranjos</span></td>
-            <td class="num" data-label="Preis / Person">95,00–185,00&nbsp;€</td>
+            <td class="item">Tag 4 — noch offen <span class="sub">Santana / Río Real / Santa Clara erneut, Los Naranjos oder Baviera</span></td>
+            <td class="num" data-label="Preis / Person">55,00–185,00&nbsp;€</td>
             <td data-label="Status"><span class="badge warn">Entscheidung Tag 2</span></td>
           </tr>
           <tr>
-            <td class="item">Tag 5 — Baviera <span class="sub">(mit Golfamore)</span></td>
-            <td class="num" data-label="Preis / Person">55,00&nbsp;€</td>
-            <td data-label="Status"><span class="badge danger">noch buchen</span></td>
+            <td class="item">Tag 5 — Mijas Golf – Los Lagos</td>
+            <td class="num" data-label="Preis / Person">115,00&nbsp;€</td>
+            <td data-label="Status"><span class="badge ok">Gebucht (Alex)</span></td>
           </tr>
         </tbody>
         <tfoot>
           <tr>
             <td>Greenfees gesamt</td>
-            <td class="num" data-label="Preis / Person">890,00–980,00&nbsp;€</td>
+            <td class="num" data-label="Preis / Person">965,50–1.095,50&nbsp;€</td>
             <td></td>
           </tr>
           <tr class="grand">
             <td>Gesamt pro Person</td>
-            <td class="num" data-label="Preis / Person">1.679,64–1.769,64&nbsp;€</td>
+            <td class="num" data-label="Preis / Person">1.755,14–1.885,14&nbsp;€</td>
             <td></td>
           </tr>
         </tfoot>
@@ -619,17 +641,12 @@
   <section class="flags">
     <h2 class="section-head">Offene Punkte</h2>
     <ul class="flags-list">
-      <li><span><strong>Tag 4</strong>: Entscheidung zwischen Santana, Río Real oder Santa Clara (jeweils erneut) sowie Los Naranjos fällt erst am Ende von Tag 2.</span></li>
-      <li><span><strong>Santana</strong> (Tag 1): noch nicht buchbar. Laut Homepage sind E-Trolleys mietbar, und die Etikette-Regeln haben einen Abschnitt zu Hand-/E-Trolleys — Laufen sollte also möglich sein.</span></li>
-      <li><span><strong>Santa Clara</strong> (Tag 2): noch nicht buchbar.</span></li>
-      <li><span><strong>Río Real</strong> (Tag 2): wäre schon buchbar, E-Trolleys laut Homepage ebenfalls möglich. Buchung wird aber zurückgehalten, bis Santa Clara auch gebucht werden kann.</span></li>
-      <li><span><strong>Baviera</strong> (Tag 5): Trolleys ebenfalls mietbar, Laufen also auch hier möglich. Schon buchbar, allerdings nicht über die App.</span></li>
-      <li><span><strong>Santa Clara &amp; Baviera</strong>: Buchung bewusst zurückgestellt — beide laufen über Golfamore, die 2027er Karte gibt es noch nicht, in Q4 sind vermutlich noch Promos zu erwarten.</span></li>
+      <li><span><strong>Tag 4</strong>: Entscheidung zwischen Santana, Río Real oder Santa Clara (jeweils erneut), Los Naranjos oder Baviera fällt erst am Ende von Tag 2.</span></li>
     </ul>
   </section>
 
   <footer class="meta-foot">
-    Stand der Recherche: 20.08.2026
+    Aktualisiert am 06.12.2026
   </footer>
 
 </div>
