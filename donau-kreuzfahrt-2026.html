@@ -135,14 +135,18 @@
     font-size: 15px;
   }
 
-  footer {
-    background: var(--navy-dark);
-    color: #C9D3E0;
-    padding: 26px 28px;
+  .stops { margin-top: 6px; }
+  .stops li { margin: 8px 0; }
+  .stops .addr { display: block; color: #5A6575; font-size: 15px; }
+  .body a { color: var(--navy); }
+  h3 {
+    color: var(--gold-text);
     font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    margin-top: 14px;
   }
-  footer .wrap { padding: 0 8px; }
-  footer strong { color: #fff; }
 
   @media (max-width: 480px) {
     body { font-size: 16px; }
@@ -168,12 +172,45 @@
   <section class="day">
     <div class="date"><div class="dow">SA</div><div class="dm">19.12.</div></div>
     <div class="body">
+      <h2>Anfahrt Hochheim → Passau</h2>
+      <span class="time">PKW-Annahme ab 13:30</span>
+      <h3>Laden unterwegs (Ionity)</h3>
+      <ul class="stops">
+        <li><a href="https://maps.google.com/?q=Ionity+Rastanlage+Haidt+S%C3%BCd+97355+Kleinlangheim">Haidt Süd</a>
+          <span class="addr">Rastanlage Haidt Süd, 97355 Kleinlangheim</span></li>
+        <li><a href="https://maps.google.com/?q=Ionity+An+der+Westtangente+10+90518+Altdorf+bei+N%C3%BCrnberg">Altdorf bei Nürnberg</a>
+          <span class="addr">An der Westtangente 10, 90518 Altdorf bei Nürnberg</span></li>
+        <li><a href="https://maps.google.com/?q=Ionity+Karl-Schiller-Str.+16+92348+Berg+bei+Neumarkt">Neumarkt</a>
+          <span class="addr">Karl-Schiller-Str. 16, 92348 Berg bei Neumarkt i.d.OPf.</span></li>
+        <li><a href="https://maps.google.com/?q=Ionity+Rastanlage+Bayerischer+Wald+S%C3%BCd+94336+Hunderdorf">Bayerischer Wald Süd</a>
+          <span class="addr">Rastanlage Bayerischer Wald Süd, 94336 Hunderdorf</span></li>
+      </ul>
+      <h3>Parken während der Kreuzfahrt</h3>
+      <ul class="stops">
+        <li><a href="https://maps.google.com/?q=Messestra%C3%9Fe+6+94036+Passau">Messestraße 6, 94036 Passau</a>
+          <span class="addr">Navi-Adresse · Annahme für A-ROSA-Gäste ab 13:30 Uhr</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="day">
+    <div class="date"><div class="dow">SA</div><div class="dm">19.12.</div></div>
+    <div class="body">
       <h2>Passau</h2>
-      <span class="time">Ablegen 16:00</span>
+      <span class="time">Check-in an Bord ab 15:00 · Ablegen 16:00</span>
       <ul>
-        <li>Früh anreisen, Christkindlmarkt am Dom</li>
+        <li>Früh anreisen, Christkindlmarkt am Dom (ab 10:00 geöffnet)</li>
         <li>Babybett &amp; Hochstuhl beim Check-in prüfen</li>
         <li>Ruhiger erster Abend</li>
+      </ul>
+      <h3>Parken für den Christkindlmarkt</h3>
+      <ul class="stops">
+        <li><a href="https://maps.google.com/?q=Tiefgarage+R%C3%B6merplatz+Passau">Tiefgarage Römerplatz</a>
+          <span class="addr">Direkt in der Altstadt, ca. 5 Min. zum Domplatz · 24 Std. · Einfahrt 1,95 m, enge Zufahrt, nur Kartenzahlung, samstags oft früh voll</span></li>
+        <li><a href="https://maps.google.com/?q=Zentralgarage+Passau+Nikolastra%C3%9Fe">Zentralgarage Passau</a>
+          <span class="addr">Innenstadt/Nikolastraße, ca. 10 Min. zum Domplatz · 24 Std. · über 600 Plätze, breite Parkbuchten</span></li>
+        <li><a href="https://maps.google.com/?q=Parkdeck+Ilzbr%C3%BCcke+Halser+Str.+1+Passau">Parkdeck Ilzbrücke</a>
+          <span class="addr">Halser Str. 1, ca. 10 Min. zum Domplatz (Fußgängertunnel) · 24 Std. · günstig, Zahlung per App/Münzen/Karte</span></li>
       </ul>
     </div>
   </section>
@@ -245,11 +282,6 @@
 
 </main>
 
-<footer>
-  <div class="wrap">
-    <strong>Mitnehmen:</strong> Thermo-Overall, Fäustlinge, Fußsack, Trage, Verdunkelung, White-Noise, Snacks, ein paar neue Spielsachen
-  </div>
-</footer>
 
 </body>
 </html>
